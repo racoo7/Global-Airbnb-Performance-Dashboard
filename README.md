@@ -110,6 +110,14 @@ Global-Airbnb-Performance-Dashboard/
 ```
 **All these files are in the zipped folder named "Dashboard Files".**
 
+## Dashboard Preview
+
+![Global Airbnb Performance Dashboard](Global%20Airbnb%20Performance%20Dashboard_p1.png)
+
+![Global Airbnb Performance Dashboard](Global%20Airbnb%20Performance%20Dashboard_p2.png)
+
+![Global Airbnb Performance Dashboard](Global%20Airbnb%20Performance%20Dashboard_p3.png)
+
 ## How to Use
 
 1. Download or clone this repository.
